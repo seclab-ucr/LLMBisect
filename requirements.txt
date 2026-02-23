@@ -1,0 +1,16 @@
+# LLM-Bisect Dependencies
+
+# OpenAI API client
+openai>=1.0.0
+
+# HTTP client (used by openai)
+httpx>=0.25.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Optional: for parallel processing optimization
+# multiprocessing is part of Python stdlib
